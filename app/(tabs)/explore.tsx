@@ -1,112 +1,113 @@
-import { Image } from 'expo-image';
-import { Platform, StyleSheet } from 'react-native';
+/**
+ * Explore Screen — Thematic browsing, prompts, challenges
+ */
 
-import { Collapsible } from '@/components/ui/collapsible';
-import { ExternalLink } from '@/components/external-link';
-import ParallaxScrollView from '@/components/parallax-scroll-view';
-import { ThemedText } from '@/components/themed-text';
-import { ThemedView } from '@/components/themed-view';
-import { IconSymbol } from '@/components/ui/icon-symbol';
-import { Fonts } from '@/constants/theme';
+import { useState } from 'react';
+import { View, Text, TouchableOpacity, ScrollView, StyleSheet } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { useRouter } from 'expo-router';
+import { Ionicons } from '@expo/vector-icons';
 
-export default function TabTwoScreen() {
+import { useTheme, Typography, Spacing, BorderRadius, Shadows } from '@/src/theme';
+import themes from '@/src/data/themes.json';
+import prompts from '@/src/data/prompts.json';
+
+export default function ExploreScreen() {
+  const router = useRouter();
+  const { colors } = useTheme();
+  const [selectedTheme, setSelectedTheme] = useState<string | null>(null);
+  const themePrompts = selectedTheme
+    ? prompts.filter((p) => p.theme === selectedTheme)
+    : prompts.slice(0, 5);
+
   return (
-    <ParallaxScrollView
-      headerBackgroundColor={{ light: '#D0D0D0', dark: '#353636' }}
-      headerImage={
-        <IconSymbol
-          size={310}
-          color="#808080"
-          name="chevron.left.forwardslash.chevron.right"
-          style={styles.headerImage}
-        />
-      }>
-      <ThemedView style={styles.titleContainer}>
-        <ThemedText
-          type="title"
-          style={{
-            fontFamily: Fonts.rounded,
-          }}>
-          Explore
-        </ThemedText>
-      </ThemedView>
-      <ThemedText>This app includes example code to help you get started.</ThemedText>
-      <Collapsible title="File-based routing">
-        <ThemedText>
-          This app has two screens:{' '}
-          <ThemedText type="defaultSemiBold">app/(tabs)/index.tsx</ThemedText> and{' '}
-          <ThemedText type="defaultSemiBold">app/(tabs)/explore.tsx</ThemedText>
-        </ThemedText>
-        <ThemedText>
-          The layout file in <ThemedText type="defaultSemiBold">app/(tabs)/_layout.tsx</ThemedText>{' '}
-          sets up the tab navigator.
-        </ThemedText>
-        <ExternalLink href="https://docs.expo.dev/router/introduction">
-          <ThemedText type="link">Learn more</ThemedText>
-        </ExternalLink>
-      </Collapsible>
-      <Collapsible title="Android, iOS, and web support">
-        <ThemedText>
-          You can open this project on Android, iOS, and the web. To open the web version, press{' '}
-          <ThemedText type="defaultSemiBold">w</ThemedText> in the terminal running this project.
-        </ThemedText>
-      </Collapsible>
-      <Collapsible title="Images">
-        <ThemedText>
-          For static images, you can use the <ThemedText type="defaultSemiBold">@2x</ThemedText> and{' '}
-          <ThemedText type="defaultSemiBold">@3x</ThemedText> suffixes to provide files for
-          different screen densities
-        </ThemedText>
-        <Image
-          source={require('@/assets/images/react-logo.png')}
-          style={{ width: 100, height: 100, alignSelf: 'center' }}
-        />
-        <ExternalLink href="https://reactnative.dev/docs/images">
-          <ThemedText type="link">Learn more</ThemedText>
-        </ExternalLink>
-      </Collapsible>
-      <Collapsible title="Light and dark mode components">
-        <ThemedText>
-          This template has light and dark mode support. The{' '}
-          <ThemedText type="defaultSemiBold">useColorScheme()</ThemedText> hook lets you inspect
-          what the user&apos;s current color scheme is, and so you can adjust UI colors accordingly.
-        </ThemedText>
-        <ExternalLink href="https://docs.expo.dev/develop/user-interface/color-themes/">
-          <ThemedText type="link">Learn more</ThemedText>
-        </ExternalLink>
-      </Collapsible>
-      <Collapsible title="Animations">
-        <ThemedText>
-          This template includes an example of an animated component. The{' '}
-          <ThemedText type="defaultSemiBold">components/HelloWave.tsx</ThemedText> component uses
-          the powerful{' '}
-          <ThemedText type="defaultSemiBold" style={{ fontFamily: Fonts.mono }}>
-            react-native-reanimated
-          </ThemedText>{' '}
-          library to create a waving hand animation.
-        </ThemedText>
-        {Platform.select({
-          ios: (
-            <ThemedText>
-              The <ThemedText type="defaultSemiBold">components/ParallaxScrollView.tsx</ThemedText>{' '}
-              component provides a parallax effect for the header image.
-            </ThemedText>
-          ),
-        })}
-      </Collapsible>
-    </ParallaxScrollView>
+    <SafeAreaView style={[styles.container, { backgroundColor: colors.background }]} edges={['top']}>
+      <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.scrollContent}>
+        <View style={styles.header}>
+          <Text style={[styles.headerTitle, { color: colors.textPrimary }]}>Explore</Text>
+          <Text style={[styles.headerSubtitle, { color: colors.textSecondary }]}>
+            Discover themes and guided reflections
+          </Text>
+        </View>
+
+        {/* 7-Day Challenge */}
+        <TouchableOpacity style={[styles.challengeCard, { backgroundColor: colors.primary }]} activeOpacity={0.8}>
+          <View>
+            <Text style={styles.challengeTitle}>7-Day Reflection Challenge</Text>
+            <Text style={styles.challengeSubtitle}>Deepen your Qur'an connection</Text>
+          </View>
+          <View style={styles.challengeBadge}>
+            <Text style={styles.challengeDay}>Day 1</Text>
+          </View>
+        </TouchableOpacity>
+
+        {/* Themes Grid */}
+        <Text style={[styles.sectionTitle, { color: colors.textPrimary }]}>Themes</Text>
+        <View style={styles.themesGrid}>
+          {themes.map((theme) => (
+            <TouchableOpacity
+              key={theme.id}
+              style={[
+                styles.themeCard,
+                { backgroundColor: colors.surface, borderColor: colors.border },
+                selectedTheme === theme.id && { borderColor: theme.color, backgroundColor: theme.color + '15' },
+              ]}
+              onPress={() => setSelectedTheme(selectedTheme === theme.id ? null : theme.id)}
+            >
+              <Text style={styles.themeIcon}>{theme.icon}</Text>
+              <Text style={[styles.themeName, { color: colors.textPrimary }]}>{theme.name}</Text>
+              <Text style={[styles.themeArabic, { color: colors.textMuted }]}>{theme.nameArabic}</Text>
+            </TouchableOpacity>
+          ))}
+        </View>
+
+        {/* Prompts */}
+        <Text style={[styles.sectionTitle, { color: colors.textPrimary }]}>
+          {selectedTheme ? `${themes.find((t) => t.id === selectedTheme)?.name} Prompts` : 'Featured Prompts'}
+        </Text>
+        {themePrompts.map((prompt, i) => (
+          <TouchableOpacity
+            key={i}
+            style={[styles.promptCard, { backgroundColor: colors.surface }, Shadows.sm]}
+            activeOpacity={0.7}
+            onPress={() => router.push({ pathname: '/reflect', params: { verseKey: '1:1', arabicText: '', prompt: prompt.text } })}
+          >
+            <Ionicons name="bulb-outline" size={18} color={colors.accent} />
+            <Text style={[styles.promptText, { color: colors.textPrimary }]}>{prompt.text}</Text>
+            <Ionicons name="chevron-forward" size={16} color={colors.textMuted} />
+          </TouchableOpacity>
+        ))}
+      </ScrollView>
+    </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
-  headerImage: {
-    color: '#808080',
-    bottom: -90,
-    left: -35,
-    position: 'absolute',
+  container: { flex: 1 },
+  scrollContent: { padding: Spacing.lg, paddingBottom: Spacing.xxxl },
+  header: { marginBottom: Spacing.xl },
+  headerTitle: { ...Typography.h1 },
+  headerSubtitle: { ...Typography.body, marginTop: Spacing.xs },
+  challengeCard: {
+    flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center',
+    borderRadius: BorderRadius.lg, padding: Spacing.xl, marginBottom: Spacing.xl,
   },
-  titleContainer: {
-    flexDirection: 'row',
-    gap: 8,
+  challengeTitle: { color: '#fff', fontSize: 18, fontWeight: '700' },
+  challengeSubtitle: { color: 'rgba(255,255,255,0.8)', marginTop: 4 },
+  challengeBadge: { backgroundColor: 'rgba(255,255,255,0.2)', paddingHorizontal: Spacing.lg, paddingVertical: Spacing.sm, borderRadius: BorderRadius.full },
+  challengeDay: { color: '#fff', fontWeight: '700' },
+  sectionTitle: { ...Typography.h3, marginBottom: Spacing.md },
+  themesGrid: { flexDirection: 'row', flexWrap: 'wrap', gap: Spacing.sm, marginBottom: Spacing.xl },
+  themeCard: {
+    width: '30%', flexGrow: 1, alignItems: 'center',
+    paddingVertical: Spacing.lg, borderRadius: BorderRadius.md, borderWidth: 1,
   },
+  themeIcon: { fontSize: 24, marginBottom: Spacing.xs },
+  themeName: { ...Typography.bodySmall, fontWeight: '600' },
+  themeArabic: { ...Typography.caption, marginTop: 2 },
+  promptCard: {
+    flexDirection: 'row', alignItems: 'center', gap: Spacing.md,
+    padding: Spacing.lg, borderRadius: BorderRadius.md, marginBottom: Spacing.sm,
+  },
+  promptText: { ...Typography.body, flex: 1, fontStyle: 'italic' },
 });

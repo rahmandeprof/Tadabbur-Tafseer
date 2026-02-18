@@ -1,0 +1,17 @@
+[
+  { "id": "patience", "name": "Patience", "nameArabic": "صبر", "color": "#5B7FA5", "icon": "hourglass" },
+  { "id": "gratitude", "name": "Gratitude", "nameArabic": "شكر", "color": "#6BA368", "icon": "heart" },
+  { "id": "family", "name": "Family", "nameArabic": "أسرة", "color": "#C47A5A", "icon": "people" },
+  { "id": "justice", "name": "Justice", "nameArabic": "عدل", "color": "#8B6BAE", "icon": "scale" },
+  { "id": "prayer", "name": "Prayer", "nameArabic": "صلاة", "color": "#4A9B8E", "icon": "moon" },
+  { "id": "ethics", "name": "Ethics", "nameArabic": "أخلاق", "color": "#7A8B5A", "icon": "compass" },
+  { "id": "faith", "name": "Faith", "nameArabic": "إيمان", "color": "#B8965A", "icon": "star" },
+  { "id": "love", "name": "Love & Mercy", "nameArabic": "رحمة", "color": "#C46A7A", "icon": "heart-outline" },
+  { "id": "knowledge", "name": "Knowledge", "nameArabic": "علم", "color": "#5A8BAE", "icon": "book" },
+  { "id": "repentance", "name": "Repentance", "nameArabic": "توبة", "color": "#7B9B6A", "icon": "refresh" },
+  { "id": "provision", "name": "Provision", "nameArabic": "رزق", "color": "#C5A355", "icon": "gift" },
+  { "id": "hereafter", "name": "Hereafter", "nameArabic": "آخرة", "color": "#6A7B9B", "icon": "cloud" },
+  { "id": "community", "name": "Community", "nameArabic": "أمة", "color": "#9B7A6A", "icon": "people-circle" },
+  { "id": "nature", "name": "Nature & Signs", "nameArabic": "آيات", "color": "#5AAE7B", "icon": "leaf" },
+  { "id": "struggle", "name": "Struggle", "nameArabic": "جهاد", "color": "#AE5A5A", "icon": "fitness" }
+]

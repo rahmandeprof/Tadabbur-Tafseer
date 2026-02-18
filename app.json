@@ -1,25 +1,26 @@
 {
   "expo": {
-    "name": "tadabbur-app",
-    "slug": "tadabbur-app",
+    "name": "Qur'an Reflections",
+    "slug": "quran-reflections",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "tadabburapp",
+    "scheme": "quranreflections",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tadabbur.reflections"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0D7377",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "package": "com.tadabbur.reflections"
     },
     "web": {
       "output": "static",
@@ -33,16 +34,24 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
+          "backgroundColor": "#FAFAF7",
           "dark": {
-            "backgroundColor": "#000000"
+            "backgroundColor": "#121619"
           }
         }
-      ]
+      ],
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "d3d1e5d2-a488-4db3-9a69-f0e488d922ad"
+      }
+    },
+    "owner": "rahmandeprof"
   }
 }

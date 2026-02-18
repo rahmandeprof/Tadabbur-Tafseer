@@ -1,0 +1,992 @@
+[
+    {
+        "id": 1,
+        "title": "Creation of Heavens & Earth",
+        "description": "Subtle word order differences when describing the creation of heavens and earth",
+        "verses": [
+            {
+                "verseKey": "2:164",
+                "surah": "Al-Baqarah",
+                "ayah": 164
+            },
+            {
+                "verseKey": "3:190",
+                "surah": "Aal-Imran",
+                "ayah": 190
+            }
+        ],
+        "category": "cosmology"
+    },
+    {
+        "id": 2,
+        "title": "Guidance for the Muttaqeen",
+        "description": "Opening of Al-Baqarah vs Aal-Imran: similar phrasing with different continuations",
+        "verses": [
+            {
+                "verseKey": "2:2",
+                "surah": "Al-Baqarah",
+                "ayah": 2
+            },
+            {
+                "verseKey": "3:3",
+                "surah": "Aal-Imran",
+                "ayah": 3
+            },
+            {
+                "verseKey": "3:4",
+                "surah": "Aal-Imran",
+                "ayah": 4
+            }
+        ],
+        "category": "guidance"
+    },
+    {
+        "id": 3,
+        "title": "\"Do not make mischief in the land\"",
+        "description": "Similar rebuke to corruptors — wording differs in Al-Baqarah vs Al-A'raf",
+        "verses": [
+            {
+                "verseKey": "2:11",
+                "surah": "Al-Baqarah",
+                "ayah": 11
+            },
+            {
+                "verseKey": "7:56",
+                "surah": "Al-A'raf",
+                "ayah": 56
+            },
+            {
+                "verseKey": "7:85",
+                "surah": "Al-A'raf",
+                "ayah": 85
+            }
+        ],
+        "category": "ethics"
+    },
+    {
+        "id": 4,
+        "title": "Story of Adam & Angels Prostrating",
+        "description": "The command to prostrate to Adam is repeated with key differences in detail",
+        "verses": [
+            {
+                "verseKey": "2:34",
+                "surah": "Al-Baqarah",
+                "ayah": 34
+            },
+            {
+                "verseKey": "7:11",
+                "surah": "Al-A'raf",
+                "ayah": 11
+            },
+            {
+                "verseKey": "15:29",
+                "surah": "Al-Hijr",
+                "ayah": 29
+            },
+            {
+                "verseKey": "18:50",
+                "surah": "Al-Kahf",
+                "ayah": 50
+            },
+            {
+                "verseKey": "20:116",
+                "surah": "Ta-Ha",
+                "ayah": 116
+            }
+        ],
+        "category": "stories"
+    },
+    {
+        "id": 5,
+        "title": "\"Enter the gate prostrating\"",
+        "description": "The divine command in Al-Baqarah vs Al-A'raf differs in word order and context",
+        "verses": [
+            {
+                "verseKey": "2:58",
+                "surah": "Al-Baqarah",
+                "ayah": 58
+            },
+            {
+                "verseKey": "7:161",
+                "surah": "Al-A'raf",
+                "ayah": 161
+            }
+        ],
+        "category": "stories"
+    },
+    {
+        "id": 6,
+        "title": "Water from the Rock",
+        "description": "Musa striking the rock — the verbs and details change subtly between narrations",
+        "verses": [
+            {
+                "verseKey": "2:60",
+                "surah": "Al-Baqarah",
+                "ayah": 60
+            },
+            {
+                "verseKey": "7:160",
+                "surah": "Al-A'raf",
+                "ayah": 160
+            }
+        ],
+        "category": "stories"
+    },
+    {
+        "id": 7,
+        "title": "\"We gave Musa the Book\"",
+        "description": "The phrasing of giving Musa the Scripture varies across surahs",
+        "verses": [
+            {
+                "verseKey": "2:53",
+                "surah": "Al-Baqarah",
+                "ayah": 53
+            },
+            {
+                "verseKey": "2:87",
+                "surah": "Al-Baqarah",
+                "ayah": 87
+            },
+            {
+                "verseKey": "6:154",
+                "surah": "Al-An'am",
+                "ayah": 154
+            },
+            {
+                "verseKey": "17:2",
+                "surah": "Al-Isra",
+                "ayah": 2
+            }
+        ],
+        "category": "prophethood"
+    },
+    {
+        "id": 8,
+        "title": "Hearts Became Hard",
+        "description": "Different similes for hardened hearts — \"like stones\" vs \"harder than stones\"",
+        "verses": [
+            {
+                "verseKey": "2:74",
+                "surah": "Al-Baqarah",
+                "ayah": 74
+            },
+            {
+                "verseKey": "5:13",
+                "surah": "Al-Ma'idah",
+                "ayah": 13
+            },
+            {
+                "verseKey": "6:43",
+                "surah": "Al-An'am",
+                "ayah": 43
+            },
+            {
+                "verseKey": "39:22",
+                "surah": "Az-Zumar",
+                "ayah": 22
+            }
+        ],
+        "category": "faith"
+    },
+    {
+        "id": 9,
+        "title": "\"Spend from what We have provided\"",
+        "description": "Nearly identical calls to charity with slight grammatical variation",
+        "verses": [
+            {
+                "verseKey": "2:254",
+                "surah": "Al-Baqarah",
+                "ayah": 254
+            },
+            {
+                "verseKey": "14:31",
+                "surah": "Ibrahim",
+                "ayah": 31
+            },
+            {
+                "verseKey": "63:10",
+                "surah": "Al-Munafiqun",
+                "ayah": 10
+            }
+        ],
+        "category": "charity"
+    },
+    {
+        "id": 10,
+        "title": "Ayat al-Kursi vs. Aal-Imran Opening",
+        "description": "Both affirm \"There is no god but He\" — with different divine attributes following",
+        "verses": [
+            {
+                "verseKey": "2:255",
+                "surah": "Al-Baqarah",
+                "ayah": 255
+            },
+            {
+                "verseKey": "3:2",
+                "surah": "Aal-Imran",
+                "ayah": 2
+            }
+        ],
+        "category": "tawheed"
+    },
+    {
+        "id": 11,
+        "title": "\"Beautified for people is the love of desires\"",
+        "description": "Contrast between worldly desires in Aal-Imran and worldly adornment in other surahs",
+        "verses": [
+            {
+                "verseKey": "3:14",
+                "surah": "Aal-Imran",
+                "ayah": 14
+            },
+            {
+                "verseKey": "18:46",
+                "surah": "Al-Kahf",
+                "ayah": 46
+            }
+        ],
+        "category": "dunya"
+    },
+    {
+        "id": 12,
+        "title": "\"Do not lose hope in the mercy of Allah\"",
+        "description": "Similar reassurance with different audiences and contexts",
+        "verses": [
+            {
+                "verseKey": "3:139",
+                "surah": "Aal-Imran",
+                "ayah": 139
+            },
+            {
+                "verseKey": "12:87",
+                "surah": "Yusuf",
+                "ayah": 87
+            },
+            {
+                "verseKey": "39:53",
+                "surah": "Az-Zumar",
+                "ayah": 53
+            }
+        ],
+        "category": "mercy"
+    },
+    {
+        "id": 13,
+        "title": "\"Indeed, in the creation of heavens and earth\"",
+        "description": "The opening phrase is identical but what follows — signs for whom — differs",
+        "verses": [
+            {
+                "verseKey": "3:190",
+                "surah": "Aal-Imran",
+                "ayah": 190
+            },
+            {
+                "verseKey": "10:6",
+                "surah": "Yunus",
+                "ayah": 6
+            },
+            {
+                "verseKey": "45:3",
+                "surah": "Al-Jathiyah",
+                "ayah": 3
+            }
+        ],
+        "category": "cosmology"
+    },
+    {
+        "id": 14,
+        "title": "Story of Maryam receiving provision",
+        "description": "Zakariya finds provision with Maryam — different contextual framing",
+        "verses": [
+            {
+                "verseKey": "3:37",
+                "surah": "Aal-Imran",
+                "ayah": 37
+            },
+            {
+                "verseKey": "19:25",
+                "surah": "Maryam",
+                "ayah": 25
+            }
+        ],
+        "category": "stories"
+    },
+    {
+        "id": 15,
+        "title": "\"Obey Allah and obey the Messenger\"",
+        "description": "This recurring command appears with varying consequences and continuations",
+        "verses": [
+            {
+                "verseKey": "3:32",
+                "surah": "Aal-Imran",
+                "ayah": 32
+            },
+            {
+                "verseKey": "4:59",
+                "surah": "An-Nisa",
+                "ayah": 59
+            },
+            {
+                "verseKey": "5:92",
+                "surah": "Al-Ma'idah",
+                "ayah": 92
+            },
+            {
+                "verseKey": "24:54",
+                "surah": "An-Nur",
+                "ayah": 54
+            },
+            {
+                "verseKey": "47:33",
+                "surah": "Muhammad",
+                "ayah": 33
+            }
+        ],
+        "category": "obedience"
+    },
+    {
+        "id": 16,
+        "title": "\"And when your Lord said to the angels\"",
+        "description": "The beginning of the khalifah narrative — subtle phrasing changes each time",
+        "verses": [
+            {
+                "verseKey": "2:30",
+                "surah": "Al-Baqarah",
+                "ayah": 30
+            },
+            {
+                "verseKey": "15:28",
+                "surah": "Al-Hijr",
+                "ayah": 28
+            },
+            {
+                "verseKey": "38:71",
+                "surah": "Sad",
+                "ayah": 71
+            }
+        ],
+        "category": "stories"
+    },
+    {
+        "id": 17,
+        "title": "\"Fear the Fire prepared for the disbelievers\"",
+        "description": "Warning of the Fire — similar structure in Al-Baqarah and Aal-Imran",
+        "verses": [
+            {
+                "verseKey": "2:24",
+                "surah": "Al-Baqarah",
+                "ayah": 24
+            },
+            {
+                "verseKey": "3:131",
+                "surah": "Aal-Imran",
+                "ayah": 131
+            }
+        ],
+        "category": "warnings"
+    },
+    {
+        "id": 18,
+        "title": "\"And hold firmly to the rope of Allah\"",
+        "description": "Unity commands with similar imagery but different surrounding context",
+        "verses": [
+            {
+                "verseKey": "3:103",
+                "surah": "Aal-Imran",
+                "ayah": 103
+            },
+            {
+                "verseKey": "22:78",
+                "surah": "Al-Hajj",
+                "ayah": 78
+            }
+        ],
+        "category": "unity"
+    },
+    {
+        "id": 19,
+        "title": "\"Whoever kills a soul\"",
+        "description": "The sanctity of life expressed with similar but not identical phrasing",
+        "verses": [
+            {
+                "verseKey": "5:32",
+                "surah": "Al-Ma'idah",
+                "ayah": 32
+            },
+            {
+                "verseKey": "17:33",
+                "surah": "Al-Isra",
+                "ayah": 33
+            }
+        ],
+        "category": "ethics"
+    },
+    {
+        "id": 20,
+        "title": "\"Say: He is Allah, the One\" vs Tawheed declarations",
+        "description": "Declarations of divine oneness with different supporting attributes",
+        "verses": [
+            {
+                "verseKey": "112:1",
+                "surah": "Al-Ikhlas",
+                "ayah": 1
+            },
+            {
+                "verseKey": "2:163",
+                "surah": "Al-Baqarah",
+                "ayah": 163
+            },
+            {
+                "verseKey": "6:19",
+                "surah": "Al-An'am",
+                "ayah": 19
+            }
+        ],
+        "category": "tawheed"
+    },
+    {
+        "id": 21,
+        "title": "\"We have made the Quran easy to remember\"",
+        "description": "This exact phrase repeats 4 times in Surah Al-Qamar with identical wording",
+        "verses": [
+            {
+                "verseKey": "54:17",
+                "surah": "Al-Qamar",
+                "ayah": 17
+            },
+            {
+                "verseKey": "54:22",
+                "surah": "Al-Qamar",
+                "ayah": 22
+            },
+            {
+                "verseKey": "54:32",
+                "surah": "Al-Qamar",
+                "ayah": 32
+            },
+            {
+                "verseKey": "54:40",
+                "surah": "Al-Qamar",
+                "ayah": 40
+            }
+        ],
+        "category": "quran"
+    },
+    {
+        "id": 22,
+        "title": "\"Which of the favors of your Lord will you deny?\"",
+        "description": "Repeated refrain in Ar-Rahman — 31 times with different blessings preceding each",
+        "verses": [
+            {
+                "verseKey": "55:13",
+                "surah": "Ar-Rahman",
+                "ayah": 13
+            },
+            {
+                "verseKey": "55:16",
+                "surah": "Ar-Rahman",
+                "ayah": 16
+            },
+            {
+                "verseKey": "55:18",
+                "surah": "Ar-Rahman",
+                "ayah": 18
+            },
+            {
+                "verseKey": "55:21",
+                "surah": "Ar-Rahman",
+                "ayah": 21
+            }
+        ],
+        "category": "gratitude"
+    },
+    {
+        "id": 23,
+        "title": "\"Woe to the deniers\"",
+        "description": "Recurring refrain in Al-Mursalat — each preceded by different evidence",
+        "verses": [
+            {
+                "verseKey": "77:15",
+                "surah": "Al-Mursalat",
+                "ayah": 15
+            },
+            {
+                "verseKey": "77:19",
+                "surah": "Al-Mursalat",
+                "ayah": 19
+            },
+            {
+                "verseKey": "77:24",
+                "surah": "Al-Mursalat",
+                "ayah": 24
+            },
+            {
+                "verseKey": "77:28",
+                "surah": "Al-Mursalat",
+                "ayah": 28
+            }
+        ],
+        "category": "warnings"
+    },
+    {
+        "id": 24,
+        "title": "Pharaoh's arrogance",
+        "description": "Pharaoh's claim of divinity — phrased differently in each surah",
+        "verses": [
+            {
+                "verseKey": "7:127",
+                "surah": "Al-A'raf",
+                "ayah": 127
+            },
+            {
+                "verseKey": "20:49",
+                "surah": "Ta-Ha",
+                "ayah": 49
+            },
+            {
+                "verseKey": "26:29",
+                "surah": "Ash-Shu'ara",
+                "ayah": 29
+            },
+            {
+                "verseKey": "28:38",
+                "surah": "Al-Qasas",
+                "ayah": 38
+            },
+            {
+                "verseKey": "79:24",
+                "surah": "An-Nazi'at",
+                "ayah": 24
+            }
+        ],
+        "category": "stories"
+    },
+    {
+        "id": 25,
+        "title": "\"Verily, with hardship comes ease\"",
+        "description": "The famous pair — identical wording, deliberately repeated for emphasis",
+        "verses": [
+            {
+                "verseKey": "94:5",
+                "surah": "Ash-Sharh",
+                "ayah": 5
+            },
+            {
+                "verseKey": "94:6",
+                "surah": "Ash-Sharh",
+                "ayah": 6
+            }
+        ],
+        "category": "patience"
+    },
+    {
+        "id": 26,
+        "title": "\"And do not approach unlawful sexual intercourse\"",
+        "description": "Prohibition of zina with similar language but different surrounding commandments",
+        "verses": [
+            {
+                "verseKey": "17:32",
+                "surah": "Al-Isra",
+                "ayah": 32
+            },
+            {
+                "verseKey": "25:68",
+                "surah": "Al-Furqan",
+                "ayah": 68
+            }
+        ],
+        "category": "ethics"
+    },
+    {
+        "id": 27,
+        "title": "\"And the servants of the Most Merciful\"",
+        "description": "Qualities of the righteous described in Al-Furqan vs similar lists elsewhere",
+        "verses": [
+            {
+                "verseKey": "25:63",
+                "surah": "Al-Furqan",
+                "ayah": 63
+            },
+            {
+                "verseKey": "25:64",
+                "surah": "Al-Furqan",
+                "ayah": 64
+            },
+            {
+                "verseKey": "23:1",
+                "surah": "Al-Mu'minun",
+                "ayah": 1
+            },
+            {
+                "verseKey": "23:2",
+                "surah": "Al-Mu'minun",
+                "ayah": 2
+            }
+        ],
+        "category": "virtue"
+    },
+    {
+        "id": 28,
+        "title": "\"The Day when no soul shall avail another\"",
+        "description": "Nearly identical descriptions of Judgment Day — minor word variations that scholars discuss",
+        "verses": [
+            {
+                "verseKey": "2:48",
+                "surah": "Al-Baqarah",
+                "ayah": 48
+            },
+            {
+                "verseKey": "2:123",
+                "surah": "Al-Baqarah",
+                "ayah": 123
+            },
+            {
+                "verseKey": "82:19",
+                "surah": "Al-Infitar",
+                "ayah": 19
+            }
+        ],
+        "category": "judgment"
+    },
+    {
+        "id": 29,
+        "title": "\"Allah does not burden a soul beyond its capacity\"",
+        "description": "Divine mercy in burden — similar assurance with different elaborations",
+        "verses": [
+            {
+                "verseKey": "2:286",
+                "surah": "Al-Baqarah",
+                "ayah": 286
+            },
+            {
+                "verseKey": "6:152",
+                "surah": "Al-An'am",
+                "ayah": 152
+            },
+            {
+                "verseKey": "7:42",
+                "surah": "Al-A'raf",
+                "ayah": 42
+            },
+            {
+                "verseKey": "23:62",
+                "surah": "Al-Mu'minun",
+                "ayah": 62
+            }
+        ],
+        "category": "mercy"
+    },
+    {
+        "id": 30,
+        "title": "\"Indeed, the righteous will be in gardens\"",
+        "description": "Paradise descriptions — the righteous in gardens, phrased with different details each time",
+        "verses": [
+            {
+                "verseKey": "44:51",
+                "surah": "Ad-Dukhan",
+                "ayah": 51
+            },
+            {
+                "verseKey": "52:17",
+                "surah": "At-Tur",
+                "ayah": 17
+            },
+            {
+                "verseKey": "54:54",
+                "surah": "Al-Qamar",
+                "ayah": 54
+            },
+            {
+                "verseKey": "76:5",
+                "surah": "Al-Insan",
+                "ayah": 5
+            }
+        ],
+        "category": "paradise"
+    },
+    {
+        "id": 31,
+        "title": "\"So remember Me; I will remember you\"",
+        "description": "Dhikr reciprocity — unique to Al-Baqarah but echoed in concept elsewhere",
+        "verses": [
+            {
+                "verseKey": "2:152",
+                "surah": "Al-Baqarah",
+                "ayah": 152
+            },
+            {
+                "verseKey": "29:45",
+                "surah": "Al-Ankabut",
+                "ayah": 45
+            },
+            {
+                "verseKey": "33:41",
+                "surah": "Al-Ahzab",
+                "ayah": 41
+            }
+        ],
+        "category": "dhikr"
+    },
+    {
+        "id": 32,
+        "title": "\"Wherever you may be, death will overtake you\"",
+        "description": "Mortality reminders — similar phrases with different lessons attached",
+        "verses": [
+            {
+                "verseKey": "4:78",
+                "surah": "An-Nisa",
+                "ayah": 78
+            },
+            {
+                "verseKey": "3:145",
+                "surah": "Aal-Imran",
+                "ayah": 145
+            },
+            {
+                "verseKey": "62:8",
+                "surah": "Al-Jumu'ah",
+                "ayah": 8
+            }
+        ],
+        "category": "death"
+    },
+    {
+        "id": 33,
+        "title": "\"He created man from clay\"",
+        "description": "The material of human creation — clay, dust, water — changes between narrations",
+        "verses": [
+            {
+                "verseKey": "6:2",
+                "surah": "Al-An'am",
+                "ayah": 2
+            },
+            {
+                "verseKey": "15:26",
+                "surah": "Al-Hijr",
+                "ayah": 26
+            },
+            {
+                "verseKey": "23:12",
+                "surah": "Al-Mu'minun",
+                "ayah": 12
+            },
+            {
+                "verseKey": "32:7",
+                "surah": "As-Sajdah",
+                "ayah": 7
+            },
+            {
+                "verseKey": "55:14",
+                "surah": "Ar-Rahman",
+                "ayah": 14
+            }
+        ],
+        "category": "creation"
+    },
+    {
+        "id": 34,
+        "title": "\"Those who believe and do righteous deeds\"",
+        "description": "The most recurring pairing in the Quran — appears 50+ times with varied rewards",
+        "verses": [
+            {
+                "verseKey": "2:25",
+                "surah": "Al-Baqarah",
+                "ayah": 25
+            },
+            {
+                "verseKey": "2:82",
+                "surah": "Al-Baqarah",
+                "ayah": 82
+            },
+            {
+                "verseKey": "4:57",
+                "surah": "An-Nisa",
+                "ayah": 57
+            },
+            {
+                "verseKey": "18:107",
+                "surah": "Al-Kahf",
+                "ayah": 107
+            },
+            {
+                "verseKey": "103:3",
+                "surah": "Al-Asr",
+                "ayah": 3
+            }
+        ],
+        "category": "faith"
+    },
+    {
+        "id": 35,
+        "title": "\"And We certainly tested those before them\"",
+        "description": "Testing the believers — similar assurances with different historical examples",
+        "verses": [
+            {
+                "verseKey": "2:155",
+                "surah": "Al-Baqarah",
+                "ayah": 155
+            },
+            {
+                "verseKey": "3:186",
+                "surah": "Aal-Imran",
+                "ayah": 186
+            },
+            {
+                "verseKey": "29:2",
+                "surah": "Al-Ankabut",
+                "ayah": 2
+            },
+            {
+                "verseKey": "29:3",
+                "surah": "Al-Ankabut",
+                "ayah": 3
+            }
+        ],
+        "category": "trials"
+    },
+    {
+        "id": 36,
+        "title": "\"And your God is one God\"",
+        "description": "Monotheism declarations — identical core message, different supporting arguments",
+        "verses": [
+            {
+                "verseKey": "2:163",
+                "surah": "Al-Baqarah",
+                "ayah": 163
+            },
+            {
+                "verseKey": "16:22",
+                "surah": "An-Nahl",
+                "ayah": 22
+            },
+            {
+                "verseKey": "21:108",
+                "surah": "Al-Anbiya",
+                "ayah": 108
+            },
+            {
+                "verseKey": "41:6",
+                "surah": "Fussilat",
+                "ayah": 6
+            }
+        ],
+        "category": "tawheed"
+    },
+    {
+        "id": 37,
+        "title": "Ibraheem's du'a about the Sacred House",
+        "description": "Ibrahim's prayer for Makkah — similar in Al-Baqarah and Ibrahim with different scope",
+        "verses": [
+            {
+                "verseKey": "2:126",
+                "surah": "Al-Baqarah",
+                "ayah": 126
+            },
+            {
+                "verseKey": "14:35",
+                "surah": "Ibrahim",
+                "ayah": 35
+            },
+            {
+                "verseKey": "14:37",
+                "surah": "Ibrahim",
+                "ayah": 37
+            }
+        ],
+        "category": "du'a"
+    },
+    {
+        "id": 38,
+        "title": "\"He is the First and the Last\"",
+        "description": "Divine attributes — unique in Al-Hadid, but contextually tied to similar descriptions",
+        "verses": [
+            {
+                "verseKey": "57:3",
+                "surah": "Al-Hadid",
+                "ayah": 3
+            },
+            {
+                "verseKey": "59:22",
+                "surah": "Al-Hashr",
+                "ayah": 22
+            },
+            {
+                "verseKey": "59:23",
+                "surah": "Al-Hashr",
+                "ayah": 23
+            },
+            {
+                "verseKey": "59:24",
+                "surah": "Al-Hashr",
+                "ayah": 24
+            }
+        ],
+        "category": "names_of_allah"
+    },
+    {
+        "id": 39,
+        "title": "\"And the earth — We spread it out\"",
+        "description": "Earth as spread out for habitation — different verbs used for the same concept",
+        "verses": [
+            {
+                "verseKey": "15:19",
+                "surah": "Al-Hijr",
+                "ayah": 19
+            },
+            {
+                "verseKey": "50:7",
+                "surah": "Qaf",
+                "ayah": 7
+            },
+            {
+                "verseKey": "51:48",
+                "surah": "Adh-Dhariyat",
+                "ayah": 48
+            },
+            {
+                "verseKey": "71:19",
+                "surah": "Nuh",
+                "ayah": 19
+            }
+        ],
+        "category": "cosmology"
+    },
+    {
+        "id": 40,
+        "title": "\"And when the sky is split open\"",
+        "description": "Day of Judgment sky imagery — splitting, peeling, rolling up — different verbs each time",
+        "verses": [
+            {
+                "verseKey": "25:25",
+                "surah": "Al-Furqan",
+                "ayah": 25
+            },
+            {
+                "verseKey": "55:37",
+                "surah": "Ar-Rahman",
+                "ayah": 37
+            },
+            {
+                "verseKey": "69:16",
+                "surah": "Al-Haqqah",
+                "ayah": 16
+            },
+            {
+                "verseKey": "77:9",
+                "surah": "Al-Mursalat",
+                "ayah": 9
+            },
+            {
+                "verseKey": "82:1",
+                "surah": "Al-Infitar",
+                "ayah": 1
+            },
+            {
+                "verseKey": "84:1",
+                "surah": "Al-Inshiqaq",
+                "ayah": 1
+            }
+        ],
+        "category": "judgment"
+    }
+]
